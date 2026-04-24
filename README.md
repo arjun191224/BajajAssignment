@@ -11,7 +11,7 @@ A full-stack application that processes hierarchical node edge strings, construc
 | **Backend API** | `https://bajajassignment-76qf.onrender.com` |
 | **Frontend** | `https://bajaj-assignment-rho-inky.vercel.app/` |
 
-> Replace the above with your actual deployed URLs after deployment.
+
 
 ---
 
@@ -147,43 +147,5 @@ npx -y serve frontend
 
 ---
 
-## 🚀 Deployment Guide
-
-This project is a monorepo. Follow these steps to deploy the backend and frontend separately.
-
-### 1. Backend on Render (Web Service)
-1.  Go to [Render Dashboard](https://dashboard.render.com/).
-2.  **New +** > **Web Service**.
-3.  Connect your GitHub repository.
-4.  **Settings:**
-    *   **Name:** `bajaj-backend`
-    *   **Root Directory:** `backend`
-    *   **Runtime:** `Node`
-    *   **Build Command:** `npm install`
-    *   **Start Command:** `node index.js`
-5.  **Environment Variables:**
-    *   `USER_ID`: `yourname_ddmmyyyy`
-    *   `EMAIL_ID`: `your@srmist.edu.in`
-    *   `COLLEGE_ROLL_NUMBER`: `RA...`
-6.  Click **Create Web Service**. 
-7.  **Note your URL:** It will look like `https://bajaj-backend.onrender.com`.
-
-### 2. Frontend on Vercel
-1.  Go to [Vercel Dashboard](https://vercel.com/dashboard).
-2.  **Add New...** > **Project**.
-3.  Import your GitHub repository.
-4.  **Project Settings:**
-    *   **Root Directory:** `frontend`
-    *   **Framework Preset:** `Vite`
-5.  **Environment Variables:**
-    *   Add a variable named **`VITE_API_BASE`**.
-    *   **Value:** `https://bajaj-backend.onrender.com` (Use your actual Render URL from step 1).
-6.  Click **Deploy**.
-
----
-
-
-
-## 📄 License
 
 MIT — Original work for SRM Full Stack Engineering Challenge.
