@@ -1,16 +1,21 @@
 import styles from './ResultsPanel.module.css'
 
-function TreeNode({ name, children, isRoot = false }) {
+function TreeNode({ name, children, isRoot = false, isLast = true }) {
   const childEntries = Object.entries(children)
   
   return (
-    <div className={styles.treeNode}>
+    <div className={`${styles.treeNode} ${isRoot ? styles.rootTreeNode : ''}`}>
       <div className={`${styles.treeLabel} ${isRoot ? styles.rootNode : ''}`}>
-        {!isRoot && <span className={styles.treeConnector}>{childEntries.length > 1 ? '├─' : '└─'}</span>}
+        {!isRoot && <span className={styles.treeConnector}>{isLast ? '└─' : '├─'}</span>}
         <span className={styles.treeNodeName}>{name}</span>
       </div>
-      {childEntries.map(([childName, grandChildren]) => (
-        <TreeNode key={childName} name={childName} children={grandChildren} />
+      {childEntries.map(([childName, grandChildren], index) => (
+        <TreeNode 
+          key={childName} 
+          name={childName} 
+          children={grandChildren} 
+          isLast={index === childEntries.length - 1}
+        />
       ))}
     </div>
   )

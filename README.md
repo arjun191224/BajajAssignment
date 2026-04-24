@@ -8,8 +8,8 @@ A full-stack application that processes hierarchical node edge strings, construc
 
 | Component | URL |
 |-----------|-----|
-| **Backend API** | `https://your-backend.vercel.app` |
-| **Frontend** | `https://your-frontend.vercel.app` |
+| **Backend API** | `https://bajajassignment-76qf.onrender.com` |
+| **Frontend** | `https://bajaj-assignment-rho-inky.vercel.app/` |
 
 > Replace the above with your actual deployed URLs after deployment.
 

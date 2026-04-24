@@ -152,6 +152,7 @@
 .hierarchyBody { padding: 1rem; }
 
 .treeNode { padding-left: 1.5rem; position: relative; }
+.rootTreeNode { padding-left: 0; }
 .treeNode::before {
   content: '';
   position: absolute;
