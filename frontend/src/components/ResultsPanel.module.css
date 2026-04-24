@@ -1,0 +1,202 @@
+.panel {
+  background: var(--bg-panel);
+  backdrop-filter: blur(16px);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-panel);
+  padding: 1.5rem;
+  animation: fade-in 0.6s ease both;
+}
+
+.panelHeader { margin-bottom: 1.25rem; }
+.panelTitle {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.emptyState, .errorState {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem 2rem;
+  text-align: center;
+  gap: 0.75rem;
+}
+
+.emptyIcon { font-size: 3rem; opacity: 0.3; }
+.emptyTitle { font-size: 1rem; font-weight: 600; color: var(--text-secondary); }
+.emptyDesc { font-size: 0.85rem; color: var(--text-muted); max-width: 28ch; }
+
+.errorState {
+  background: rgba(248, 113, 113, 0.05);
+  border: 1px solid rgba(248, 113, 113, 0.2);
+  border-radius: var(--radius-lg);
+}
+.errorIcon { font-size: 2.5rem; }
+.errorTitle { font-size: 1rem; font-weight: 600; color: var(--accent-danger); }
+.errorDesc { font-size: 0.85rem; color: var(--text-secondary); }
+
+.summaryGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.summaryCard {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 1rem;
+  text-align: center;
+}
+
+.summaryValue {
+  font-size: 1.75rem;
+  font-weight: 800;
+  background: var(--gradient-brand);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  line-height: 1;
+}
+
+.summaryLabel {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+.tabs {
+  display: flex;
+  gap: 0.25rem;
+  background: rgba(0,0,0,0.2);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 0.25rem;
+  margin-bottom: 1.25rem;
+}
+
+.tab {
+  flex: 1;
+  padding: 0.5rem;
+  background: transparent;
+  border: none;
+  border-radius: var(--radius-sm);
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all var(--transition);
+}
+
+.tab.active {
+  background: var(--gradient-brand);
+  color: #fff;
+  box-shadow: 0 2px 8px rgba(129,140,248,0.3);
+}
+
+.tabBadge {
+  background: rgba(255,255,255,0.15);
+  border-radius: 100px;
+  padding: 0 6px;
+  font-size: 0.7rem;
+}
+
+.hierarchyCard {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  margin-bottom: 1rem;
+}
+
+.hierarchyHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem;
+  border-bottom: 1px solid var(--border-subtle);
+  background: rgba(0,0,0,0.15);
+}
+
+.rootBadge {
+  width: 36px;
+  height: 36px;
+  background: var(--gradient-brand);
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  color: #fff;
+}
+
+.rootName { font-weight: 700; color: var(--text-primary); }
+.rootLabel { font-size: 0.7rem; color: var(--text-muted); }
+
+.metaChip {
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.25rem 0.75rem;
+  border-radius: 100px;
+}
+.depthChip { background: rgba(129,140,248,0.1); color: var(--accent-primary); }
+.cycleChip { background: rgba(251,191,36,0.1); color: var(--accent-warn); }
+
+.hierarchyBody { padding: 1rem; }
+
+.treeNode { padding-left: 1.5rem; position: relative; }
+.treeNode::before {
+  content: '';
+  position: absolute;
+  left: 12px;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: var(--border-subtle);
+}
+
+.treeLabel { display: flex; align-items: center; gap: 0.5rem; margin-bottom: 4px; }
+.treeConnector { color: var(--text-muted); font-family: monospace; }
+.treeNodeName {
+  display: inline-flex;
+  padding: 2px 8px;
+  background: rgba(129,140,248,0.1);
+  border-radius: 4px;
+  color: var(--accent-primary);
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+}
+
+.rootNode .treeNodeName { background: rgba(129,140,248,0.25); border: 1px solid var(--accent-primary); }
+
+.simpleList { display: flex; flex-direction: column; gap: 0.5rem; }
+.listItem {
+  padding: 0.75rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+}
+.listItemIcon { color: var(--accent-danger); font-weight: bold; margin-right: 8px; }
+
+.rawJson {
+  background: rgba(0,0,0,0.3);
+  padding: 1rem;
+  border-radius: var(--radius-md);
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--text-code);
+  overflow: auto;
+  max-height: 400px;
+}
+
+.listEmpty { text-align: center; color: var(--text-muted); padding: 2rem; }
+.cycleMessage { color: var(--accent-warn); font-size: 0.85rem; }
