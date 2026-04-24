@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Environment variables — never commit secrets
+.env
+
+# Build output
+dist/
+build/
+
+# Logs
+*.log
+
+# Temp scripts
+git_commits.bat
+test_api.bat
+test_api.js
