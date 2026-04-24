@@ -182,25 +182,7 @@ This project is a monorepo. Follow these steps to deploy the backend and fronten
 
 ---
 
-## 📋 Commit History
-```
-chore: init project structure and package.json
-chore: configure express server with cors and json middleware
-feat: add input validation logic for node format
-feat: add duplicate edge detection
-feat: add tree construction from valid edges
-feat: add cycle detection using dfs
-feat: add depth calculation for non-cyclic trees
-feat: add summary object generation
-feat: wire up POST /bfhl route with full processing pipeline
-fix: handle edge cases -- self-loops, multi-parent nodes, pure cycles
-feat: build frontend ui with input, submit, and response display
-chore: add vercel/render config for deployment
-fix: verify cors and response schema against spec
-chore: add readme with api docs and hosted urls
-```
 
----
 
 ## 📄 License
 
